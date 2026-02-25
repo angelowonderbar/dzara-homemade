@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding: 50px; }
+        .payment-box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; }
+        input { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: blue; color: white; border: none; cursor: pointer; }
+        .flex { display: flex; gap: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="payment-box">
+    <h3>Payment Details</h3>
+    <form>
+        <label>Card Number</label>
+        <input type="text" placeholder="0000 0000 0000 0000">
+        
+        <div class="flex">
+            <div>
+                <label>Expiry</label>
+                <input type="text" placeholder="MM/YY">
+            </div>
+            <div>
+                <label>CVV</label>
+                <input type="text" placeholder="123">
+            </div>
+        </div>
+
+        <button type="submit">Pay Now</button>
+    </form>
+</div>
+
+</body>
+</html>
